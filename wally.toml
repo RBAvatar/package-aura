@@ -1,0 +1,7 @@
+[package]
+name = "rbavatar/rbaura"
+description = "Client-side aura rendering package for RBAvatar skins on Roblox"
+version = "0.1.0"
+license = "MIT"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
