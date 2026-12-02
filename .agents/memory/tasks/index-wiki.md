@@ -1,0 +1,36 @@
+# Index, wiki, and code structure
+
+**Status:** in progress
+
+## Goal
+
+Bring this repository in line with the owner's index-creator, information-creator
+rules, so every package is mapped, documented, and structured the same way.
+
+## Objective
+
+- Every index lives in `.agents/index/` as `{scope}-index.md`, reachable from `root-index.md`, and no `INDEX.md` remains.
+- Human wiki pages live under `wiki/{folder}/`, with an installation page that uses this repository's real commands.
+- Release `0.1.1` is logged and indexed.
+
+## Detail
+
+- No behaviour change is intended anywhere. This repository has no source code, so it gets no API module or refactor.
+- Version `0.1.1` is a patch: documentation, structure, and a non-breaking API addition.
+- `wiki/logs/` keeps its version folders; only its index moves.
+
+## Tasks
+
+| # | Title | Scope | Branch | PR |
+|---|---|---|---|---|
+| 1 | Task record | Write this record before any work | `plan/index-wiki` |  |
+| 2 | Wiki pages | Move wiki pages into `wiki/information/` and add an installation page | `docs/wiki-pages` |  |
+| 3 | Index tree | Move every index into `.agents/index/` and delete `INDEX.md` files | `docs/index-tree` |  |
+| 4 | Release 0.1.1 | Version bump, changelog, log index row, and closing this record | `release/0.1.1` |  |
+
+## Progress
+
+### Task 1 — plan/index-wiki
+
+- Landed: this record, before any of the work.
+- Left: every other task.
