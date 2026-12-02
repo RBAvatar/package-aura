@@ -40,3 +40,9 @@ rules, so every package is mapped, documented, and structured the same way.
 - Landed: `wiki/information/installation.md`; links updated.
 - Left: the index tree, and the release.
 - Next task depends on: the `wiki/information/` paths, which the index lists.
+
+### Task 3 — docs/agents-guide
+
+- Added at the owner's request after this record was written; the task list above is updated at release.
+- Landed: `AGENTS.md` created to describe only this package: what it is, its layout, and its own coding standards. Generic Git, commit, and indexing rules that come from outside this repository are gone.
+- Next task depends on: `AGENTS.md` pointing at `.agents/index/root-index.md`, which the index task creates.
